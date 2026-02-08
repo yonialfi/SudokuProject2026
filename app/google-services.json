@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "191051600747",
+    "project_id": "sudokuproject2026",
+    "storage_bucket": "sudokuproject2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:191051600747:android:4439684fda52c61b74322e",
+        "android_client_info": {
+          "package_name": "com.example.sudokuproject2026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1Q-rET-Wwpl4yDsiiGlnpsMiULczwI3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
